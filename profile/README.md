@@ -18,7 +18,7 @@ BLUMIX is divided into three independent components that work together as a dist
 
 ```mermaid
 flowchart TD
-    A["BLUMIX Server<br/>x86 / x86-64"] <-->|"Network communication"| B["BLUMIX ESP<br/>ESP32"]
+    A["BLUMIX Server<br/>x86 / x86-64"] <-->|"USB"| B["BLUMIX ESP<br/>ESP32"]
     B <-->|"SNES hardware interface"| C["BLUMIX SNES<br/>Super Nintendo"]
 ```
 
