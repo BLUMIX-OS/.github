@@ -18,7 +18,7 @@ BLUMIX is divided into three independent components that work together as a dist
 
 ```mermaid
 flowchart TD
-    A["BLUMIX Server<br/>x86 / x86-64"] <-->|"USB"| B["BLUMIX ESP<br/>ESP32"]
+    A["BLUMIX Server<br/>x86 (i386)"] <-->|"USB"| B["BLUMIX ESP<br/>ESP32"]
     B <-->|"SNES hardware interface"| C["BLUMIX SNES<br/>Super Nintendo"]
 ```
 
@@ -27,13 +27,13 @@ flowchart TD
 The server is the core of the ecosystem. It runs the BLUMIX operating system and provides the computing environment used by connected terminals.
 
 - MINIX-inspired microkernel architecture.
-- Designed exclusively for x86 (32-bit) and x86-64 (64-bit) processors.
+- Designed exclusively for x86 (32-bit) processors, compatible with amd64 devices.
 - POSIX compatibility.
 - Kernel and system services.
 - Driver and service isolation as an architectural objective.
 - Provides the computing environment for connected clients.
 
-**Architecture support:** IA-32 and x86-64 only. ARM and other server architectures are not currently targeted.
+**Architecture support:** i386 only (x86_64 with retro-compability). ARM and other server architectures are not currently targeted.
 
 Repository: [blumix](https://github.com/BLUMIX-OS/blumix)
 
